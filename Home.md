@@ -12,8 +12,7 @@ Files and document to be indexed must be in a JSON format with title and structu
 ![JSON Format](https://raw.githubusercontent.com/andela-aonifade/dplex/development/images/jsonformat.png)
 ### Screenshot of Dplex
 
-![Indexed Document]
-(https://raw.githubusercontent.com/andela-aonifade/dplex/development/images/screenshot3.png)
+![Indexed Document](https://raw.githubusercontent.com/andela-aonifade/dplex/development/images/screenshot3.png)
 
 ![Uploading multiple files](https://raw.githubusercontent.com/andela-aonifade/dplex/development/images/screenshot1.png)
 
